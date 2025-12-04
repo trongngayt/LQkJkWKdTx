@@ -1,0 +1,22 @@
+import random
+
+# Generate a random number between 1 and 100
+random_number = random.randint(1, 100)
+print("Random number: ", random_number)
+
+# Generate a random list of 10 numbers between 1 and 50
+random_list = [random.randint(1, 50) for i in range(10)]
+print("Random list: ", random_list)
+
+# Generate a random string of length 5 with uppercase letters
+random_string = ''.join(random.choice('ABCDEFGHIJKLMNOPQRSTUVWXYZ') for i in range(5))
+print("Random string: ", random_string)
+
+# Generate a random boolean value
+random_bool = bool(random.getrandbits(1))
+print("Random boolean: ", random_bool)
+
+# Shuffle a list of numbers
+numbers = [1, 2, 3, 4, 5]
+random.shuffle(numbers)
+print("Shuffled numbers: ", numbers)
